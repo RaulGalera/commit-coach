@@ -1,32 +1,32 @@
 ---
 name: pr
-description: Redacta el título y la descripción de un pull request a partir de los cambios de la rama. Úsala cuando el usuario vaya a abrir un PR o pida su descripción.
+description: Drafts a pull request title and description from the branch changes. Use when the user is about to open a PR or asks for its description.
 ---
 
 # Commit Coach: pull request
 
-1. Detecta la rama base (normalmente `main`) y ejecuta `git log <base>..HEAD --oneline` y `git diff <base>...HEAD --stat`.
-2. Lee los cambios importantes para entender la intención real.
-3. Genera:
+1. Detect the base branch (usually `main`) and run `git log <base>..HEAD --oneline` and `git diff <base>...HEAD --stat`.
+2. Read the important changes to understand the real intent.
+3. Generate:
 
 ```
-Título: <tipo>: <resumen corto>
+Title: <type>: <short summary>
 
-## Qué cambia
+## What changes
 - ...
 
-## Por qué
+## Why
 ...
 
-## Cómo probarlo
+## How to test
 1. ...
 
-## Notas
-(riesgos, migraciones, capturas pendientes)
+## Notes
+(risks, migrations, pending screenshots)
 ```
 
-## Reglas
-- Describe el propósito, no repitas la lista de archivos.
-- Los pasos de "Cómo probarlo" deben ser concretos y ejecutables.
-- No abras el PR automáticamente: muestra el texto y espera confirmación.
-- No añadas firmas de herramientas ni coautores salvo que el usuario lo pida.
+## Rules
+- Describe the purpose; do not just repeat the list of files.
+- The "How to test" steps must be concrete and runnable.
+- Do not open the PR automatically: show the text and wait for confirmation.
+- Do not add tool signatures or co-authors unless the user asks for them.

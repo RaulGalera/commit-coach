@@ -1,25 +1,25 @@
 ---
 name: commit
-description: Genera un mensaje de commit en formato Conventional Commits a partir del diff actual. Úsala cuando el usuario quiera hacer commit o pida un mensaje de commit.
+description: Generates a Conventional Commits message from the current diff. Use when the user wants to make a commit or asks for a commit message.
 ---
 
-# Commit Coach: mensaje de commit
+# Commit Coach: commit message
 
-1. Ejecuta `git status --short` y `git diff --staged`. Si no hay nada en staging, usa `git diff`.
-2. Analiza **qué** cambió y **por qué**, no solo qué archivos tocó.
-3. Si el diff mezcla cambios no relacionados (por ejemplo, una función nueva y un arreglo de estilos), propón dividirlo en varios commits y di qué archivos van en cada uno.
-4. Redacta el mensaje con este formato:
+1. Run `git status --short` and `git diff --staged`. If nothing is staged, use `git diff`.
+2. Analyze **what** changed and **why**, not just which files were touched.
+3. If the diff mixes unrelated changes (for example, a new feature and a style fix), propose splitting it into several commits and say which files belong in each.
+4. Write the message in this format:
 
 ```
-<tipo>(<ámbito opcional>): <resumen en imperativo, máx. 72 caracteres>
+<type>(<optional scope>): <imperative summary, max 72 characters>
 
-<cuerpo opcional: el porqué del cambio, no el cómo>
+<optional body: the reason for the change, not how it was done>
 ```
 
-Tipos permitidos: `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`.
+Allowed types: `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`.
 
-## Reglas
-- Resumen en imperativo y sin punto final ("añade login", no "añadido login.").
-- No inventes cambios que no estén en el diff.
-- Muestra el mensaje al usuario y **pregunta antes de ejecutar `git commit`**.
-- No añadas líneas `Co-Authored-By` ni firmas de herramientas salvo que el usuario lo pida.
+## Rules
+- Use the imperative mood and no trailing period ("add login", not "added login.").
+- Do not invent changes that are not in the diff.
+- Show the message to the user and **ask before running `git commit`**.
+- Do not add `Co-Authored-By` lines or tool signatures unless the user asks for them.
