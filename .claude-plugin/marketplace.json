@@ -1,0 +1,13 @@
+{
+  "name": "commit-coach",
+  "owner": {
+    "name": "RaulGalera"
+  },
+  "plugins": [
+    {
+      "name": "commit-coach",
+      "source": "./",
+      "description": "Commit messages, READMEs, changelogs and PR descriptions generated from your real code and history."
+    }
+  ]
+}
