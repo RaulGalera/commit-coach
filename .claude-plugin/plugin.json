@@ -2,6 +2,19 @@
   "name": "commit-coach",
   "version": "1.0.0",
   "description": "Improve your Git workflow: commit messages, README, changelog and pull request descriptions generated from your real code.",
-  "keywords": ["git", "commits", "conventional-commits", "readme", "changelog", "pull-request"],
-  "license": "MIT"
+  "keywords": [
+    "git",
+    "commits",
+    "conventional-commits",
+    "readme",
+    "changelog",
+    "pull-request"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "RaulGalera",
+    "url": "https://github.com/RaulGalera"
+  },
+  "homepage": "https://github.com/RaulGalera/commit-coach",
+  "repository": "https://github.com/RaulGalera/commit-coach"
 }

@@ -7,7 +7,12 @@
     {
       "name": "commit-coach",
       "source": "./",
-      "description": "Commit messages, READMEs, changelogs and PR descriptions generated from your real code and history."
+      "description": "Commit messages, READMEs, changelogs and PR descriptions generated from your real code and history.",
+      "author": {
+        "name": "RaulGalera",
+        "url": "https://github.com/RaulGalera"
+      }
     }
-  ]
+  ],
+  "description": "Claude Code plugins that improve your Git workflow."
 }
