@@ -1,0 +1,7 @@
+{
+  "name": "commit-coach",
+  "version": "1.0.0",
+  "description": "Mejora tu flujo con Git: mensajes de commit, README, changelog y descripciones de PR generados a partir de tu código real.",
+  "keywords": ["git", "commits", "conventional-commits", "readme", "changelog", "pull-request"],
+  "license": "MIT"
+}
